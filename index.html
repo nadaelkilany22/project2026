@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Things to Buy - FreeGive</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Beautiful English font from Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>🎁 Free Things to Buy</h1>
+        <p>full free</p>
+    </header>
+
+    <!-- Images Section -->
+    <section class="image-gallery">
+        <h2>Product Images</h2>
+        <div class="gallery">
+            <img src="images/computer screen.webp" alt="Computer Screen" class="item-image" data-title="Computer Screen" data-description="Computer monitor in good working condition.">
+            <img src="images/laps.webp" alt="Laptop" class="item-image" data-title="Laptop" data-description="Laptop computer available for donation.">
+            <img src="images/novels.webp" alt="Novels Collection" class="item-image" data-title="Novels Collection" data-description="Collection of interesting novels and books.">
+            <img src="images/programming book.webp" alt="Programming Book" class="item-image" data-title="Programming Book" data-description="Programming textbook for learning coding.">
+            <img src="images/SELVER SOFA.webp" alt="Silver Sofa" class="item-image" data-title="Silver Sofa" data-description="Comfortable silver-colored sofa.">
+            <img src="images/sotry for kids.webp" alt="Children's Story Book" class="item-image" data-title="Children's Story Book" data-description="Story book suitable for children.">
+            <img src="images/WHITE SOFA.webp" alt="White Sofa" class="item-image" data-title="White Sofa" data-description="Elegant white sofa in excellent condition.">
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Add New Item Section -->
+        <section class="add-item-section">
+            <h2>List Your Free Item</h2>
+            <form id="itemForm">
+                <input type="text" id="title" placeholder="Product Name" required>
+                <input type="text" id="location" placeholder="Location (District/City)" required>
+                <input type="url" id="image" placeholder="Image URL (Optional)">
+                <input type="text" id="price" placeholder="Price (Free or specify amount)" required>
+                <textarea id="description" placeholder="Product Description and Condition" required></textarea>
+                <button type="submit">Post Item</button>
+            </form>
+        </section>
+
+        <!-- Display Items Section -->
+        <section class="items-grid">
+            <h2>Free Items Available</h2>
+            <div id="itemsContainer">
+                <!-- Items will appear here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Image Modal/Lightbox -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+</body>
+</html>
